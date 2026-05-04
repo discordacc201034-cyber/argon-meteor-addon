@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.example.addon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ExampleMixin",
+    "PlayerEntityMixin",
+    "MixinLivingEntity",
+    "MixinGameRenderer",
+    "ClientPlayNetworkHandlerMixin",
+    "ItemStackMixin",
+    "DisableToggleMessageMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
